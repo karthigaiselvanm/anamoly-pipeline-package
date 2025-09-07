@@ -1,0 +1,8 @@
+{
+  "files": [
+    "anomaly_pipeline_notebook.py",
+    "flask_app.py",
+    "README.md",
+    "one_page_slide.md"
+  ]
+}

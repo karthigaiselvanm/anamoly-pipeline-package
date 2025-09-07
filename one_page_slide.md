@@ -1,0 +1,1 @@
+# Mini-Project Summary\n\nProblem: Detect rare fraudulent transactions\nModels: IsolationForest, LOF, optional Autoencoder\nDeployment: Flask demo + notes\n
